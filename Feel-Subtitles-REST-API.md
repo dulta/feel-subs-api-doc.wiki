@@ -92,8 +92,8 @@ Returns a new subtitle object in JSON format. Example:
 
 - ``name``: subtitle name
 - ``text``: subtitle text: object in JSON format where keys are time in
-    seconds, values are the commands for Kiiroo device. For example:
-    ``{"0":1, "0.12":1, "2.1":4, "2.9":0}``
+  seconds, values are the commands for Kiiroo device. For example:
+  ``{"0":1, "0.12":1, "2.1":4, "2.9":0}``
 - ``type``: subtitle type, can be "penetration" or "vibration"
 - ``description``: subtitle description, text describing the subtitle.
 
@@ -128,17 +128,17 @@ Returns a new subtitle object in JSON format. Example:
 URL parameters
 **************
 - ``video-id`` - video ID, string. If video with this ID doesn't exist,
-                404 error is returned.
+  404 error is returned.
 - ``subtitle-id`` - subtitle ID, integer. If subtitle with this ID doesn't
-                    exist or does not belong to this video, 404 error is returned.
+  exist or does not belong to this video, 404 error is returned.
 - ``apptoken`` - application token
 
 ##### POST parameters
 
 - ``name``: subtitle name, string
 - ``text``: subtitle text: object in JSON format where keys are time in
-    seconds, values are the commands for Kiiroo device. For example:
-    ``{"0":1, "0.12":1, "2.1":4, "2.9":0}``
+  seconds, values are the commands for Kiiroo device. For example:
+  ``{"0":1, "0.12":1, "2.1":4, "2.9":0}``
 - ``type``: subtitle type, can be ``penetration`` or ``vibration``, string
 - ``description``: subtitle description, text describing the subtitle.
 
