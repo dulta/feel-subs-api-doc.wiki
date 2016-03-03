@@ -29,14 +29,14 @@ Initial release
 - Per-video access apptokens
 - Warning when invalid JSON is passed as subtitle text
 - HTTPS communication with the desktop Kiiroo app
-- Playing subtitles in invalid JSON format with keys without quotes (like {8.12:4})
+- Playing subtitles in invalid JSON format with keys without quotes (like ``{8.12:4}``)
 - Reporting error if trying to play subtitles before library initialization
 - Sending 0 to device when playing is stopped
 - Library is split into 2 parts:
-  1. manager part (feelsubs.manager.js/feelsubs.manager.min.js), contains
-     $feelsubs.manager object
-  2. player/devices part (feelsubs.player.js/feelsubs.player.min.js), contains
-     $feelsubs.player and $feelsubs.devices objects
+  1. manager part (``feelsubs.manager.js``/``feelsubs.manager.min.js``), contains
+     ``$feelsubs.manager`` object
+  2. player/devices part (``feelsubs.player.js``/``feelsubs.player.min.js``), contains
+     ``$feelsubs.player`` and ``$feelsubs.devices`` objects
 
 ### Library location
 
