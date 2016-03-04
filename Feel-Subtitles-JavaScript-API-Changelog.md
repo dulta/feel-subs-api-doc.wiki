@@ -41,10 +41,10 @@ Initial release
 
 Full library:
 
-- http://feel-subs.dulta.net/static/public/js/1.1/feelsubs.js
-- http://feel-subs.dulta.net/static/public/js/1.1/feelsubs.min.js
+- http://feel-subs.dulta.net/static/public/js/1.2/feelsubs.js
+- http://feel-subs.dulta.net/static/public/js/1.2/feelsubs.min.js
 
 Player/Devices:
 
-- http://feel-subs.dulta.net/static/public/js/1.1/feelsubs.player.js
-- http://feel-subs.dulta.net/static/public/js/1.1/feelsubs.player.min.js
+- http://feel-subs.dulta.net/static/public/js/1.2/feelsubs.player.js
+- http://feel-subs.dulta.net/static/public/js/1.2/feelsubs.player.min.js
