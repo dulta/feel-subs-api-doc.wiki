@@ -173,7 +173,7 @@ URL parameter:
   admin interface. Please contact us to obtain the key.
 - ``<video-id>`` - (optional) video id to allow access to.
   If video id is provided, access with this token will be limited to 
-  playing this video only (GET request to /api/v1/videos/<video-id>/subtitles)
+  playing this video only (GET request to ``/api/v1/videos/<video-id>/subtitles``)
   If video id is not provided, this token will allow all operations.
 
 ##### Response (JSON)
